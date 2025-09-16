@@ -11,7 +11,7 @@ The goal is to uncover insights on patient demographics, costs, readmission tren
 - *(Interactive link below for full story)*  
 
 ## Interactive Dashboard  
-👉 [View the full Tableau Story on Tableau Public]((https://public.tableau.com/views/HospitalDataAnalysis_17580358504330/HospitalDetailedAnalysis?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))  
+[View the full Tableau Story on Tableau Public]((https://public.tableau.com/views/HospitalDataAnalysis_17580358504330/HospitalDetailedAnalysis?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))  
 
 The story contains:  
 1. **Demographic & KPIs** → Population profile, readmission trends, and satisfaction overview.  
