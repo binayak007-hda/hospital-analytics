@@ -10,7 +10,7 @@ The goal is to uncover insights on patient demographics, costs, readmission tren
 - **Hospital Detailed Analysis Pg-1.png** & **Hospital Detailed Analysis Pg-2.png** → Contains exported Tableau dashboards (sample pages).  
 - *(Interactive link below for full story)*  
 
-## 📊 Interactive Dashboard  
+## Interactive Dashboard  
 👉 [View the full Tableau Story on Tableau Public]((https://public.tableau.com/views/HospitalDataAnalysis_17580358504330/HospitalDetailedAnalysis?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))  
 
 The story contains:  
